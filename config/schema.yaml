@@ -1,0 +1,22 @@
+columns:
+  - SeniorCitizen: {}
+  - tenure: {}
+  - MonthlyCharges: {}
+  - TotalCharges: {}
+  - gender: {}
+  - Partner: {}
+  - Contract: {}
+  - Churn: {}
+
+num_features:
+  - SeniorCitizen
+  - tenure
+  - MonthlyCharges
+  - TotalCharges
+
+categorical_features:
+  - gender
+  - Partner
+  - Contract
+
+target_column: Churn
