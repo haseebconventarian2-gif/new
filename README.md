@@ -4,14 +4,16 @@
 
 End-to-end telco customer churn prediction project with EDA, ML pipelines, experiment tracking, and FastAPI deployment.
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Reference%20Implementation-6366F1)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white&style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Reference%20Implementation-6366F1?style=for-the-badge)
+
+[Story](#-the-story) · [Features](#-features) · [Setup](#-getting-started) · [Configuration](#-configuration)
 
 </div>
 
 ---
 
-## Overview
+## 🎯 Overview
 
 End-to-end telco customer churn prediction project with EDA, ML pipelines, experiment tracking, and FastAPI deployment.
 
@@ -23,18 +25,24 @@ The raw Telco dataset moves through schema validation, transformation, training,
 
 The project now serves as an end-to-end ML engineering example. A natural next step is experiment tracking, cross-validation, explainability, drift monitoring, and a documented model card describing appropriate and inappropriate uses.
 
-## Highlights
+## ✨ Features
 
 - Exploratory data analysis
 - Reusable preprocessing and training pipeline
 - Model evaluation and saved artifacts
 - FastAPI prediction interface
 
-## Tech Stack
+## 🧰 Tech Stack
 
-Python Â· pandas Â· scikit-learn Â· imbalanced-learn Â· FastAPI
+| Technology | Purpose |
+| --- | --- |
+| **Python** | Primary programming language |
+| **pandas** | Data analysis and transformation |
+| **scikit-learn** | Machine-learning models and evaluation |
+| **imbalanced-learn** | Class-imbalance handling |
+| **FastAPI** | API and web server |
 
-## Getting Started
+## 🚀 Getting Started
 
 ```bash
 git clone https://github.com/haseebconventarian2-gif/Churn-Prediction.git
@@ -45,13 +53,13 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-## Configuration
+## ⚙️ Configuration
 
 No external API credentials are required.
 
 > Store credentials in `.env` and never commit secrets.
 
-## Run
+## ▶️ Run
 
 ```bash
 python main.py
@@ -60,15 +68,15 @@ python main.py
 uvicorn web_app_fastapi:app --reload
 ```
 
-## Project Status
+## 📌 Project Status
 
 This is a learning and reference implementation. Review security, validation, monitoring, and deployment settings before production use.
 
-## Detailed Code Reference
+## 🧩 Detailed Code Reference
 
 **Runtime flow:** `Dataset -> validation -> transformation -> training -> evaluation -> artifacts -> API`
 
-### Repository map
+### 📁 Repository Map
 
 - `__pycache__/` - supporting package or resources
 - `artifacts/` - supporting package or resources
@@ -91,7 +99,7 @@ This is a learning and reference implementation. Review security, validation, mo
 - `WA_Fn-UseC_-Telco-Customer-Churn.csv` - project file
 - `web_app.py` - project file
 
-### Validation checklist
+## 🧪 Validation Checklist
 
 1. Install dependencies in a clean virtual environment.
 2. Configure only the environment variables needed by enabled integrations.
@@ -99,7 +107,7 @@ This is a learning and reference implementation. Review security, validation, mo
 4. Exercise successful and invalid requests.
 5. Confirm secrets, private datasets, indexes, and model artifacts are ignored.
 
-### Production checklist
+## 🔒 Production Checklist
 
 - Use managed secret storage.
 - Add authentication, authorization, rate limiting, and request-size limits.
@@ -110,3 +118,24 @@ This is a learning and reference implementation. Review security, validation, mo
 > This README reflects the current codebase. External AI, telephony, and messaging features require their respective accounts, assets, and approvals.
 
 
+
+
+## 🛠 Troubleshooting
+
+<details>
+<summary><strong>The application does not start</strong></summary>
+
+Confirm the virtual environment is active, install `requirements.txt`, and check that every required environment variable is defined.
+</details>
+
+<details>
+<summary><strong>An AI or messaging service cannot be reached</strong></summary>
+
+Verify the endpoint, credentials, deployment names, network access, and external service status. Restart the application after changing `.env`.
+</details>
+
+<details>
+<summary><strong>A model, index, or artifact is missing</strong></summary>
+
+Run the repository's documented build or training step and confirm that generated files are stored at the paths expected by the code.
+</details>
