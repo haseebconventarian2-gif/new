@@ -15,6 +15,14 @@ End-to-end telco customer churn prediction project with EDA, ML pipelines, exper
 
 End-to-end telco customer churn prediction project with EDA, ML pipelines, experiment tracking, and FastAPI deployment.
 
+## 📖 The Story
+
+Customer churn is not only a classification problem; it is a chain of decisions that starts with messy customer data and ends with an action someone can understand. This project was built to model that entire journey instead of stopping at a notebook accuracy score.
+
+The raw Telco dataset moves through schema validation, transformation, training, evaluation, and artifact persistence. Experiments remain available for exploration, while reusable components turn the work into a repeatable pipeline. A FastAPI dashboard then carries the chosen model from the training environment into an interactive prediction experience.
+
+The project now serves as an end-to-end ML engineering example. A natural next step is experiment tracking, cross-validation, explainability, drift monitoring, and a documented model card describing appropriate and inappropriate uses.
+
 ## Highlights
 
 - Exploratory data analysis
@@ -100,4 +108,5 @@ This is a learning and reference implementation. Review security, validation, mo
 - Define retention and privacy controls for audio and customer data.
 
 > This README reflects the current codebase. External AI, telephony, and messaging features require their respective accounts, assets, and approvals.
+
 
